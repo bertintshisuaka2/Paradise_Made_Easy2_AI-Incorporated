@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1763091484838,
+      "tag": "0000_clear_marvel_boy",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1763091532917,
+      "tag": "0001_faithful_mockingbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1763092201083,
+      "tag": "0002_dark_quicksilver",
+      "breakpoints": true
+    }
+  ]
+}
